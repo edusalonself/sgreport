@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>シンガポールの発展 2026年版</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #D42B2B;
+      --red-light: #ff4d4d;
+      --navy: #1a2b50;
+      --navy-light: #243669;
+      --gold: #f5a623;
+      --green: #2ecc71;
+      --bg: #f5f7fa;
+      --white: #ffffff;
+      --text: #1a1a2e;
+      --text-light: #555577;
+      --card-shadow: 0 4px 20px rgba(0,0,0,0.10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.7;
+      padding-bottom: 80px;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      color: white;
+      padding: 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+    }
+
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .flag {
+      width: 36px;
+      height: 24px;
+      border-radius: 4px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .flag-top { background: var(--red); height: 50%; }
+    .flag-bottom { background: white; height: 50%; }
+
+    .header-title {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .header-badge {
+      background: var(--red);
+      color: white;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 20px;
+    }
+
+    /* ── BOTTOM NAV ── */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--navy);
+      display: flex;
+      z-index: 1000;
+      box-shadow: 0 -2px 12px rgba(0,0,0,0.2);
+    }
+
+    .nav-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 8px 4px 10px;
+      color: rgba(255,255,255,0.5);
+      text-decoration: none;
+      font-size: 9.5px;
+      font-weight: 500;
+      transition: all 0.2s;
+      cursor: pointer;
+      gap: 2px;
+    }
+
+    .nav-item:hover, .nav-item.active {
+      color: var(--gold);
+    }
+
+    .nav-icon { font-size: 18px; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(160deg, var(--navy) 0%, #2d1b69 100%);
+      color: white;
+      padding: 40px 20px 50px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 200px; height: 200px;
+      background: rgba(212,43,43,0.15);
+      border-radius: 50%;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: -40px;
+      width: 250px; height: 250px;
+      background: rgba(245,166,35,0.08);
+      border-radius: 50%;
+    }
+
+    .hero-emoji { font-size: 52px; margin-bottom: 12px; display: block; }
+
+    .hero h1 {
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .hero-sub {
+      font-size: 13px;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 20px;
+    }
+
+    .hero-tags {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: white;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      padding: 32px 16px 8px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .section-num {
+      background: var(--red);
+      color: white;
+      font-size: 11px;
+      font-weight: 700;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--navy);
+    }
+
+    .section-subtitle {
+      font-size: 12px;
+      color: var(--text-light);
+      margin-top: 2px;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-text {
+      font-size: 13.5px;
+      color: #444;
+      line-height: 1.75;
+    }
+
+    /* ── STAT CARDS ── */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .stat-card {
+      background: white;
+      border-radius: 14px;
+      padding: 16px 12px;
+      text-align: center;
+      box-shadow: var(--card-shadow);
+      border-top: 3px solid var(--red);
+    }
+
+    .stat-card.blue { border-top-color: var(--navy); }
+    .stat-card.gold { border-top-color: var(--gold); }
+    .stat-card.green { border-top-color: var(--green); }
+
+    .stat-emoji { font-size: 24px; margin-bottom: 6px; display: block; }
+
+    .stat-num {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1;
+    }
+
+    .stat-num span {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: var(--text-light);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    .stat-source {
+      font-size: 9.5px;
+      color: #aaa;
+      margin-top: 4px;
+    }
+
+    /* ── TIMELINE ── */
+    .timeline { position: relative; padding-left: 28px; }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 10px; top: 0; bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--red), var(--navy));
+    }
+
+    .tl-item {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .tl-dot {
+      position: absolute;
+      left: -22px;
+      top: 4px;
+      width: 12px;
+      height: 12px;
+      background: var(--red);
+      border-radius: 50%;
+      border: 2px solid white;
+      box-shadow: 0 0 0 2px var(--red);
+    }
+
+    .tl-year {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--red);
+      margin-bottom: 2px;
+    }
+
+    .tl-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .tl-text {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.65;
+    }
+
+    /* ── COMPARE TABLE ── */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .compare-card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+    }
+
+    .compare-header {
+      background: var(--navy);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 16px;
+    }
+
+    .compare-row {
+      display: grid;
+      grid-template-columns: 2fr 3fr 3fr;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .compare-row:last-child { border-bottom: none; }
+
+    .compare-cell {
+      padding: 10px 12px;
+      font-size: 12.5px;
+      border-right: 1px solid #f0f0f0;
+      line-height: 1.5;
+    }
+
+    .compare-cell:last-child { border-right: none; }
+
+    .compare-cell.label {
+      background: #f8f9fc;
+      font-weight: 700;
+      font-size: 11.5px;
+      color: var(--navy);
+    }
+
+    .compare-cell.sg { color: var(--red); font-weight: 600; }
+    .compare-cell.jp { color: var(--navy); font-weight: 600; }
+
+    .compare-head-row {
+      display: grid;
+      grid-template-columns: 2fr 3fr 3fr;
+      background: #eef1f8;
+      border-bottom: 2px solid #dde2f0;
+    }
+
+    .compare-head-cell {
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      border-right: 1px solid #dde2f0;
+    }
+
+    .compare-head-cell:last-child { border-right: none; }
+
+    /* ── CHALLENGE CARDS ── */
+    .challenge-card {
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--card-shadow);
+      border-left: 4px solid var(--red);
+    }
+
+    .challenge-card.blue { border-left-color: var(--navy); }
+    .challenge-card.gold { border-left-color: var(--gold); }
+    .challenge-card.green { border-left-color: var(--green); }
+
+    .challenge-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ── LESSON CARDS ── */
+    .lesson-card {
+      background: linear-gradient(135deg, #fff 0%, #f0f4ff 100%);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: var(--card-shadow);
+      border: 1px solid #dde4f5;
+    }
+
+    .lesson-num {
+      display: inline-block;
+      background: var(--red);
+      color: white;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+    }
+
+    .lesson-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    /* ── HIGHLIGHT BOX ── */
+    .highlight {
+      background: linear-gradient(135deg, #fff3cd, #ffe08a);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      border-left: 4px solid var(--gold);
+      font-size: 13px;
+      font-weight: 600;
+      color: #7a5800;
+    }
+
+    .info-box {
+      background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      border-left: 4px solid var(--green);
+      font-size: 13px;
+      color: #1b5e20;
+    }
+
+    .warn-box {
+      background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      border-left: 4px solid var(--red);
+      font-size: 13px;
+      color: #880e2f;
+    }
+
+    /* ── BAR CHART ── */
+    .bar-chart { margin: 16px 0; }
+
+    .bar-item { margin-bottom: 12px; }
+
+    .bar-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .bar-track {
+      background: #eee;
+      border-radius: 20px;
+      height: 10px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 20px;
+      background: linear-gradient(90deg, var(--red), #ff6b6b);
+      transition: width 1s ease;
+    }
+
+    .bar-fill.blue { background: linear-gradient(90deg, var(--navy), #4a6fa5); }
+
+    /* ── SECTION DIVIDER ── */
+    .divider {
+      height: 4px;
+      margin: 8px 16px 0;
+      background: linear-gradient(90deg, var(--red), transparent);
+      border-radius: 2px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 11.5px;
+      margin-bottom: 80px;
+      line-height: 1.8;
+    }
+
+    footer strong { color: white; }
+
+    /* ── ACCORDION ── */
+    .accordion {
+      background: white;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+    }
+
+    .accordion-btn {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      text-align: left;
+      gap: 10px;
+    }
+
+    .accordion-btn-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.4;
+    }
+
+    .accordion-arrow {
+      color: var(--red);
+      font-size: 18px;
+      transition: transform 0.3s;
+      flex-shrink: 0;
+    }
+
+    .accordion.open .accordion-arrow {
+      transform: rotate(180deg);
+    }
+
+    .accordion-body {
+      display: none;
+      padding: 0 18px 18px;
+      border-top: 1px solid #f0f0f0;
+    }
+
+    .accordion.open .accordion-body { display: block; }
+
+    .accordion-body p {
+      font-size: 13.5px;
+      color: #444;
+      line-height: 1.75;
+      margin-top: 12px;
+    }
+
+    /* ── INTRO BOX ── */
+    .intro-card {
+      background: linear-gradient(135deg, var(--navy) 0%, #2d3f7c 100%);
+      color: white;
+      border-radius: 16px;
+      padding: 20px;
+      margin: 0 16px 24px;
+    }
+
+    .intro-card p { font-size: 13.5px; line-height: 1.8; opacity: 0.9; }
+    .intro-card strong { color: var(--gold); }
+
+    /* ── MAP VISUAL ── */
+    .location-card {
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--card-shadow);
+      text-align: center;
+    }
+
+    .location-visual {
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: #1565c0;
+    }
+
+    /* ── UPDATE BADGE ── */
+    .update-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 20px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    /* ── SCROLLABLE ── */
+    .scroll-x {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 8px;
+    }
+
+    .scroll-hint {
+      font-size: 11px;
+      color: #aaa;
+      text-align: right;
+      margin-bottom: 4px;
+    }
+
+    /* ── KEYWORD ── */
+    .kw {
+      background: rgba(212,43,43,0.1);
+      color: var(--red);
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    /* Wide screens */
+    @media (min-width: 600px) {
+      body { max-width: 640px; margin: 0 auto; }
+      .stats-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="header-logo">
+      <div class="flag">
+        <div class="flag-top"></div>
+        <div class="flag-bottom"></div>
+      </div>
+      <div class="header-title">シンガポールの発展<br>徹底レポート</div>
+    </div>
+    <span class="header-badge">2026年版</span>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="hero-emoji">🇸🇬</span>
+  <h1>小さな国が<br>世界の頂点へ</h1>
+  <p class="hero-sub">歴史・現状・日本との比較・将来の課題まで<br>わかりやすく解説します</p>
+  <div class="hero-tags">
+    <span class="tag">📚 中学・高校生向け</span>
+    <span class="tag">🔄 2026年最新データ</span>
+    <span class="tag">🌏 日本との比較あり</span>
+  </div>
+</div>
+
+<!-- INTRO -->
+<div class="intro-card">
+  <p>シンガポールは資源も土地もない小さな島国から出発し、今では<strong>世界第2位の豊かさ（一人あたりGDP）</strong>を誇る国になりました。なぜそんなことができたのでしょうか？このレポートで一緒に探ってみましょう！</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- SECTION 0: 基本情報 -->
+<!-- ============================================================ -->
+<section id="basics">
+  <div class="section-header">
+    <div class="section-num">基</div>
+    <div>
+      <div class="section-title">シンガポールってどんな国？</div>
+      <div class="section-subtitle">基本情報をチェック</div>
+    </div>
+  </div>
+
+  <div class="location-card">
+    <div class="location-visual">
+      🗺️ 東南アジアのマレー半島の先端<br>
+      日本から約5,300km南に位置<br><br>
+      <strong>東京23区とほぼ同じ面積（約733km²）</strong><br>
+      に約611万人が暮らすコンパクトな都市国家
+    </div>
+    <div class="card-text" style="text-align:left">
+      正式名称は<strong>シンガポール共和国</strong>。
+      マレー語・英語・中国語・タミル語の4つが公用語です。
+      人口の約74%が中華系、約14%がマレー系、約9%がインド系という<span class="kw">多民族国家</span>です。
+    </div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <span class="stat-emoji">📊</span>
+      <div class="stat-num">574<span>億ドル</span></div>
+      <div class="stat-label">GDP（2025年）<br>世界約30位</div>
+      <div class="stat-source">出典: MTI 2025</div>
+    </div>
+    <div class="stat-card blue">
+      <span class="stat-emoji">💰</span>
+      <div class="stat-num">9.4<span>万ドル</span></div>
+      <div class="stat-label">一人あたりGDP<br>世界2位（2025年）</div>
+      <div class="stat-source">出典: IMF / The Economist</div>
+    </div>
+    <div class="stat-card gold">
+      <span class="stat-emoji">👥</span>
+      <div class="stat-num">611<span>万人</span></div>
+      <div class="stat-label">総人口（2025年6月）<br>うち市民約360万人</div>
+      <div class="stat-source">出典: Population.gov.sg</div>
+    </div>
+    <div class="stat-card green">
+      <span class="stat-emoji">📈</span>
+      <div class="stat-num">4.8<span>%</span></div>
+      <div class="stat-label">GDP成長率（2025年）<br>AIや製造業が牽引</div>
+      <div class="stat-source">出典: MTI 2026年1月</div>
+    </div>
+    <div class="stat-card">
+      <span class="stat-emoji">🏆</span>
+      <div class="stat-num">2<span>位</span></div>
+      <div class="stat-label">IMD世界競争力<br>ランキング（2025年）</div>
+      <div class="stat-source">出典: IMD 2025</div>
+    </div>
+    <div class="stat-card blue">
+      <span class="stat-emoji">🎓</span>
+      <div class="stat-num">1<span>位</span></div>
+      <div class="stat-label">PISA（学力テスト）<br>全科目世界1位（2022年）</div>
+      <div class="stat-source">出典: OECD PISA 2022</div>
+    </div>
+  </div>
+
+  <div class="highlight">
+    💡 一人あたりGDP約9.4万ドルは日本（約3.4万ドル）の約3倍！<br>
+    2025年には<strong>世界で2番目に豊かな国</strong>に認定されました。
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- SECTION 1: 歴史 -->
+<!-- ============================================================ -->
+<section id="history">
+  <div class="section-header">
+    <div class="section-num">1</div>
+    <div>
+      <div class="section-title">歴史 ～独立からの大躍進～</div>
+      <div class="section-subtitle">植民地から世界トップへ</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🗓️ シンガポール年表</div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1819年</div>
+        <div class="tl-title">イギリスが貿易港を開港</div>
+        <div class="tl-text">イギリス東インド会社のラッフルズが、アジアの海上交通の要所に貿易港を開設。以来、アジアの商業拠点として発展。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1942〜1945年</div>
+        <div class="tl-title">日本軍による占領</div>
+        <div class="tl-text">第二次世界大戦中、日本軍に占領された（昭南島と呼ばれた）。戦後、再びイギリスの統治へ。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1959年</div>
+        <div class="tl-title">自治政府成立・リー・クアンユー首相就任</div>
+        <div class="tl-text">31年間（1990年まで）にわたり国を率いたリー・クアンユーが初代首相に。強力なリーダーシップで近代国家を建設。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1963〜1965年</div>
+        <div class="tl-title">マレーシア連邦に加入→分離独立</div>
+        <div class="tl-text">一度マレーシアに合併するも、民族・政治的対立から1965年に独立。天然資源も後背地もない、周囲を大国に囲まれた都市国家としてスタート。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1960〜1980年代</div>
+        <div class="tl-title">外国企業誘致で急成長</div>
+        <div class="tl-text">経済開発庁（EDB）を設立し、テキサス・インスツルメンツやヒューレット・パッカードなどの海外大企業を積極誘致。法人税を最大90%減免する思い切った優遇策で製造業が急発展。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1980年代〜2000年代</div>
+        <div class="tl-title">アジアNIESの一角に成長</div>
+        <div class="tl-text">年平均7〜9%という驚異の経済成長率で「アジアの奇跡」と世界銀行が評価。金融センターとしても台頭し、先進国の仲間入り。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2021年〜現在</div>
+        <div class="tl-title">スマート国家2.0・AIへの投資</div>
+        <div class="tl-text">AI国家戦略2.0（NAIS 2.0）を推進中。1億2,000万シンガポールドルのAI基金を設立し、世界のデジタル競争力ランキングで1位を維持。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🧑‍💼 リー・クアンユーとは？</div>
+    <div class="card-text">
+      シンガポール建国の父。1959年から1990年まで31年間首相を務め、貧しい港町を世界屈指の先進国へと変えた。<span class="kw">「優れた開発独裁者」</span>とも呼ばれ、厳格な規律と汚職ゼロの姿勢が有名。高い給与で優秀な人材を政府に集め、清廉な行政を実現した。
+    </div>
+    <div class="highlight" style="margin-top:12px">
+      💬 「われわれは第三世界の中に、第一世界のオアシスを作る」というビジョンを掲げ、それを現実にした。
+    </div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="accordion-btn-title">🌏 多民族共存はどうやって実現した？</div>
+      <span class="accordion-arrow">▼</span>
+    </button>
+    <div class="accordion-body">
+      <p>独立当初から<span class="kw">民族融和</span>が最重要課題でした。1964年には民族暴動も起きています。政府は以下の政策で対処しました：</p>
+      <p>① <strong>公共住宅（HDB）での民族混合</strong>：中華系・マレー系・インド系が同じ団地に住めるよう、民族ごとの居住割合に上限を設定（1989年〜）</p>
+      <p>② <strong>二言語教育</strong>：全員が英語を学び、さらに自分の民族の母語も学ぶ制度。英語が中立的な共通語に</p>
+      <p>③ <strong>徴兵制（1967年〜）</strong>：18歳以上の男性が民族を超えて2年間共に訓練し、連帯感を育む</p>
+      <p>その結果、2019年のギャラップ調査では「少数民族にとって住みやすい国」世界124か国中1位を達成。回答者の95%が「住みやすい」と回答しました。</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- SECTION 2: 現在 -->
+<!-- ============================================================ -->
+<section id="present">
+  <div class="section-header">
+    <div class="section-num">2</div>
+    <div>
+      <div class="section-title">現在の状況</div>
+      <div class="section-subtitle">世界最高水準の経済・社会を詳しく</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">💼 主要産業と経済の強み</div>
+    <div class="card-text">
+      シンガポール経済は大きく4つの柱で支えられています。
+    </div>
+    <div style="margin-top:14px">
+      <div class="accordion">
+        <button class="accordion-btn" onclick="toggleAccordion(this)" style="padding:12px 16px">
+          <div class="accordion-btn-title">🏦 金融センター</div>
+          <span class="accordion-arrow" style="font-size:14px">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>アジア屈指の国際金融センター。法人税率17%の低税率と安定した法治制度が世界中の企業と資本を引きつける。グローバル金融センター指数（2024年）でアジア2位。</p>
+        </div>
+      </div>
+      <div class="accordion">
+        <button class="accordion-btn" onclick="toggleAccordion(this)" style="padding:12px 16px">
+          <div class="accordion-btn-title">🚢 貿易・物流ハブ</div>
+          <span class="accordion-arrow" style="font-size:14px">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>シンガポール港は積み替え貨物量世界第1位。貿易依存度（貿易額÷GDP）は約320%と世界で突出して高く、文字通り貿易で生きている国。世界約7,000社の多国籍企業が地域拠点を置く。</p>
+        </div>
+      </div>
+      <div class="accordion">
+        <button class="accordion-btn" onclick="toggleAccordion(this)" style="padding:12px 16px">
+          <div class="accordion-btn-title">🔬 先端製造業・バイオ</div>
+          <span class="accordion-arrow" style="font-size:14px">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>半導体・電子部品・医薬品・バイオテクノロジーなどの高付加価値製造業が集積。2025年はAI関連の電子部品需要が急増し、製造業が経済成長を大きく牽引した。</p>
+        </div>
+      </div>
+      <div class="accordion">
+        <button class="accordion-btn" onclick="toggleAccordion(this)" style="padding:12px 16px">
+          <div class="accordion-btn-title">💻 AI・デジタル経済</div>
+          <span class="accordion-arrow" style="font-size:14px">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>2023年にAI国家戦略2.0を発動。1億2,000万SGD（約130億円）のAI基金を設立し、医療・製造・教育など幅広い分野にAIを導入中。IMDデジタル競争力世界1位（2024年）を維持。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🎓 世界一の教育 <span class="update-badge">✅ 最新</span></div>
+    <div class="card-text">シンガポールの生徒の学力は世界トップクラス。</div>
+    <div class="bar-chart">
+      <div class="bar-item">
+        <div class="bar-label"><span>📖 読解力（PISA 2022）</span><span>1位 / 81か国</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>🔢 数学（PISA 2022）</span><span>1位 / 81か国</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>🔬 科学（PISA 2022）</span><span>1位 / 81か国</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+      </div>
+    </div>
+    <div class="info-box">
+      📌 PISA（ピサ）とは、15歳の生徒を対象に読解力・数学・科学の実力を測る国際テスト。3年ごとに実施され2022年の最新結果ではシンガポールが全科目で<strong>世界1位</strong>。次回2025年の結果は2026年末公表予定。
+    </div>
+    <div class="card-text" style="margin-top:12px">
+      また、国民ひとりひとりがスキルアップを続けられるよう、<span class="kw">SkillsFuture</span>という国家プログラムが社会人向けの再教育を支援。世界銀行の「人的資本指数」では<strong>世界1位</strong>を獲得しています。
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🏘️ 住まいと都市環境</div>
+    <div class="card-text">
+      国民の約<strong>8割</strong>が政府系の公営住宅（HDB）に居住し、持ち家率は約<strong>90%</strong>。政府が安価で安全な住宅を供給し、国民の生活基盤を支えています。
+    </div>
+    <div class="info-box" style="margin-top:12px">
+      🌳 「シティ・イン・ネイチャー（自然の中の都市）」を目標に、2022年時点で国土の49.5%が植生。屋上緑化・垂直農場など先進的な取り組みで「世界で最も緑の多い都市」に選ばれています。
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">👶 深刻な少子高齢化 <span class="update-badge">✅ 最新</span></div>
+    <div class="warn-box">
+      ⚠️ 2025年の合計特殊出生率は<strong>0.87</strong>（過去最低）。人口を維持するために必要な2.1を大きく下回り、政府も「このままでは2040年代に市民人口が減少し始める」と警告しています。
+    </div>
+    <div class="stats-grid" style="margin-top:14px">
+      <div class="stat-card" style="border-top-color:#e74c3c">
+        <span class="stat-emoji">👶</span>
+        <div class="stat-num">0.87</div>
+        <div class="stat-label">合計特殊出生率<br>（2025年）過去最低</div>
+      </div>
+      <div class="stat-card" style="border-top-color:#e67e22">
+        <span class="stat-emoji">👴</span>
+        <div class="stat-num">20.7<span>%</span></div>
+        <div class="stat-label">65歳以上の市民<br>比率（2025年）</div>
+      </div>
+    </div>
+    <div class="card-text" style="margin-top:12px">
+      2025年時点で市民の<strong>5人に1人</strong>が65歳以上の高齢者。2030年には<strong>4人に1人</strong>（25%）になる見込みです。政府は退職年齢の引き上げ（2030年に65歳へ）や、海外からの優秀な人材受け入れで対応しています。
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🌱 環境・気候変動対策 <span class="update-badge">✅ 最新</span></div>
+    <div class="card-text">
+      2021年に発表した「シンガポール・グリーンプラン2030」の主な進捗（2025年時点）：
+    </div>
+    <div class="info-box" style="margin-top:12px">
+      ☀️ 太陽光発電容量が<strong>1.5GWp</strong>に到達（2025年目標達成）。約26万世帯分の電力を供給。
+    </div>
+    <div class="info-box">
+      🚗 2025年から新規のディーゼル乗用車・タクシーの登録を廃止。2030年には全ての新車登録をクリーンエネルギー車に移行予定。
+    </div>
+    <div class="card-text" style="margin-top:8px">
+      2025年2月には「2035年までに温室効果ガスを4,500〜5,000万トン以下に削減」という目標（NDC）を国連に提出。<strong>2050年までの温室効果ガス排出実質ゼロ</strong>を目指しています。
+    </div>
+  </div>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- SECTION 3: 日本との比較 -->
+<!-- ============================================================ -->
+<section id="compare">
+  <div class="section-header">
+    <div class="section-num">3</div>
+    <div>
+      <div class="section-title">日本と比べてみよう</div>
+      <div class="section-subtitle">似ているところ、違うところ</div>
+    </div>
+  </div>
+
+  <div class="compare-card">
+    <div class="compare-header">🔢 主要データ比較（2024〜2025年最新）</div>
+    <div class="scroll-hint">← 横にスクロールできます →</div>
+    <div class="scroll-x">
+      <div style="min-width: 320px">
+        <div class="compare-head-row">
+          <div class="compare-head-cell">項目</div>
+          <div class="compare-head-cell">🇸🇬 シンガポール</div>
+          <div class="compare-head-cell">🇯🇵 日本</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">一人あたりGDP</div>
+          <div class="compare-cell sg">約9.4万ドル<br><small>（世界2位）</small></div>
+          <div class="compare-cell jp">約3.4万ドル<br><small>（世界約30位）</small></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">GDP成長率</div>
+          <div class="compare-cell sg">4.8%<br><small>（2025年）</small></div>
+          <div class="compare-cell jp">約0.1%<br><small>（2024年）</small></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">合計特殊出生率</div>
+          <div class="compare-cell sg">0.87<br><small>（2025年・最低）</small></div>
+          <div class="compare-cell jp">1.15<br><small>（2024年・最低）</small></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">65歳以上比率</div>
+          <div class="compare-cell sg">市民の20.7%<br><small>（2025年）</small></div>
+          <div class="compare-cell jp">約29.1%<br><small>（世界最高水準）</small></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">IMD競争力</div>
+          <div class="compare-cell sg">世界2位<br><small>（2025年）</small></div>
+          <div class="compare-cell jp">世界35位<br><small>（2025年）</small></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">デジタル競争力</div>
+          <div class="compare-cell sg">世界1位<br><small>（2024年）</small></div>
+          <div class="compare-cell jp">世界31位<br><small>（2024年）</small></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">外国人比率</div>
+          <div class="compare-cell sg">約31%<br><small>（非居住者含む）</small></div>
+          <div class="compare-cell jp">約2.5%</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">腐敗認識指数</div>
+          <div class="compare-cell sg">世界3位<br><small>（2023年）</small></div>
+          <div class="compare-cell jp">世界20位<br><small>（2023年）</small></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell label">英語力<br>（EF指数）</div>
+          <div class="compare-cell sg">世界3位<br><small>（非英語圏）</small></div>
+          <div class="compare-cell jp">世界92位<br><small>（非英語圏）</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🔍 経済モデルの違い</div>
+    <div class="card-text">
+      両国はどちらもアジアの経済大国ですが、<span class="kw">成長のしくみ</span>が大きく違います。
+    </div>
+    <div class="highlight" style="margin-top:12px">
+      🇸🇬 シンガポール → 外資誘致と貿易・金融ハブ戦略。国土が小さいため、世界から企業・人材・資本を集めて成長する「開放型」モデル。
+    </div>
+    <div class="info-box">
+      🇯🇵 日本 → 自動車など製造業大国で国内市場も大きい「内需主導型」モデル。民間企業が主役で政府の産業介入は間接的。
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🌐 なぜデジタル化で差がつく？</div>
+    <div class="card-text">
+      シンガポールはデジタル競争力<strong>世界1位</strong>ですが、日本は<strong>31位</strong>。この差は行政手続きのオンライン化にも表れています。
+    </div>
+    <div class="warn-box" style="margin-top:12px">
+      🇯🇵 日本では今でも紙の書類や対面手続きが多く、「デジタル化の遅れ」が経済の弱点として指摘されています。一方、シンガポールでは住民IDを使って、税金申告から行政手続きまでほぼすべてがスマホ一台で完結します。
+    </div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="accordion-btn-title">📖 両国の教育スタイルの違いは？</div>
+      <span class="accordion-arrow">▼</span>
+    </button>
+    <div class="accordion-body">
+      <p><strong>シンガポール</strong>は全員が英語＋母語（中国語・マレー語など）の<span class="kw">バイリンガル教育</span>で、実用的な語学力を持った国際人材を育成。試験競争が厳しい面もありますが、PISA全科目世界1位の圧倒的な学力を誇ります。</p>
+      <p><strong>日本</strong>は均質な基礎学力育成に強みがあり、PISAでも上位ですが、英語力（世界92位）や発信力に課題。「知識を活かす力」を育てる教育改革を進めている最中です。</p>
+    </div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+      <div class="accordion-btn-title">🤔 両国の共通の悩みは？</div>
+      <span class="accordion-arrow">▼</span>
+    </button>
+    <div class="accordion-body">
+      <p>実は少子高齢化という大きな課題は共通です！シンガポールの出生率0.87は日本の1.15よりもさらに低い。両国とも「子どもが生まれにくい・育てにくい社会」という課題に直面しています。</p>
+      <p>違いは対応策：シンガポールは移民を積極受け入れ（人口の約31%が外国人）で補っている一方、日本は移民受け入れに慎重で女性・高齢者の労働参加を促す戦略をとっています。</p>
+    </div>
+  </div>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- SECTION 4: 将来の課題 -->
+<!-- ============================================================ -->
+<section id="challenges">
+  <div class="section-header">
+    <div class="section-num">4</div>
+    <div>
+      <div class="section-title">将来の課題</div>
+      <div class="section-subtitle">豊かな国が抱える悩みとは？</div>
+    </div>
+  </div>
+
+  <div class="challenge-card">
+    <div class="challenge-title">👶 少子化・高齢化と労働力不足</div>
+    <div class="card-text">
+      2025年の出生率は<strong>0.87</strong>（過去最低）。政府は「2040年代には市民人口が自然減少し始める」と警告しています。医療・介護コストの増大と働き手の減少が同時に進む深刻な問題です。
+    </div>
+    <div class="info-box" style="margin-top:10px">
+      対策：退職年齢を2030年に65歳へ引き上げ、70歳まで再雇用できる制度を整備。海外からの高度人材受け入れを継続。ロボット・AIで人手不足を補う。
+    </div>
+  </div>
+
+  <div class="challenge-card blue">
+    <div class="challenge-title">📊 所得格差と社会の包摂性</div>
+    <div class="card-text">
+      一人あたりGDPは世界2位ですが、豊かさが全員に届いているわけではありません。ジニ係数（所得格差の指標）は2025年に<strong>0.452</strong>（市場所得ベース）で、格差は縮小傾向にあるものの、OECD諸国平均よりは高めです。
+    </div>
+    <div class="info-box" style="margin-top:10px">
+      対策：GST（消費税）増税分を低中所得層に還付する制度や、低賃金職種の給料を段階的に引き上げる「プログレッシブ賃金モデル」を実施中。
+    </div>
+  </div>
+
+  <div class="challenge-card green">
+    <div class="challenge-title">🌊 気候変動・海面上昇リスク</div>
+    <div class="card-text">
+      国土の約30%が海抜5m未満の低地で、地球温暖化による海面上昇が深刻なリスクです。政府は今後の沿岸防護に<strong>1,000億シンガポールドル以上（約11兆円）</strong>の投資が必要と試算しています。
+    </div>
+    <div class="info-box" style="margin-top:10px">
+      対策：グリーンプラン2030で太陽光発電拡大・EV普及・カーボン税段階引き上げ。2050年温室効果ガス排出実質ゼロ目標を掲げる。
+    </div>
+  </div>
+
+  <div class="challenge-card gold">
+    <div class="challenge-title">🌏 国際競争の激化と地政学リスク</div>
+    <div class="card-text">
+      アジアのビジネスハブとして成長してきましたが、ドバイや中国・上海なども台頭中。また米中対立の激化は、輸出入に頼るシンガポール経済の大きなリスクです。
+    </div>
+    <div class="info-box" style="margin-top:10px">
+      対策：AI・バイオ・グリーン産業など次世代分野へ先行投資し、付加価値をさらに高める戦略。ASEAN（東南アジア諸国連合）の連携も強化中。
+    </div>
+  </div>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- SECTION 5: 日本への教訓 -->
+<!-- ============================================================ -->
+<section id="lessons">
+  <div class="section-header">
+    <div class="section-num">5</div>
+    <div>
+      <div class="section-title">日本が学べること</div>
+      <div class="section-subtitle">シンガポールからの6つの教訓</div>
+    </div>
+  </div>
+
+  <div class="lesson-card">
+    <span class="lesson-num">教訓①</span>
+    <div class="lesson-title">🎯 長期的な国家戦略を持つ</div>
+    <div class="card-text">シンガポールは独立直後から50〜100年後を見越したビジョンを持ち続けました。日本も「人口減少時代の国家100年の計」として、ぶれない超党派的な戦略立案が必要です。</div>
+  </div>
+
+  <div class="lesson-card">
+    <span class="lesson-num">教訓②</span>
+    <div class="lesson-title">💻 行政のデジタル化を急ぐ</div>
+    <div class="card-text">シンガポールはスマホ一台で税金申告から引越し手続きまで完結。日本はデジタル庁を設立しましたが、まだ道半ば。マイナンバーの徹底活用と紙・押印文化からの脱却が急務です。</div>
+  </div>
+
+  <div class="lesson-card">
+    <span class="lesson-num">教訓③</span>
+    <div class="lesson-title">🌍 多様な人材を世界から招く</div>
+    <div class="card-text">人口の31%が外国人というシンガポールの開放性は、労働力不足への有効な処方箋。日本も高度人材・留学生が定住しやすい環境整備と多文化共生への社会的意識改革が求められます。</div>
+  </div>
+
+  <div class="lesson-card">
+    <span class="lesson-num">教訓④</span>
+    <div class="lesson-title">🗣️ 英語力・国際発信力を高める</div>
+    <div class="card-text">英語力ランキングでシンガポールは世界3位、日本は92位という大きな差があります。幼少期からの英語教育強化や、大学授業の英語化拡大など、グローバル人材育成の加速が必要です。</div>
+  </div>
+
+  <div class="lesson-card">
+    <span class="lesson-num">教訓⑤</span>
+    <div class="lesson-title">🏘️ 住宅政策と都市緑化</div>
+    <div class="card-text">シンガポールは国民9割が持ち家を持ち、国土の50%近くが緑。日本でも人口減少で生まれる空き地・空き家を緑化に活用し、住みやすい都市づくりを進めるヒントになります。</div>
+  </div>
+
+  <div class="lesson-card">
+    <span class="lesson-num">教訓⑥</span>
+    <div class="lesson-title">🏛️ 清廉で効率的な政府を目指す</div>
+    <div class="card-text">腐敗認識指数で世界3位のシンガポール（日本20位）の強みは、優秀な人材を高給で確保した清廉な行政。日本も政治資金の透明化や、データに基づく行政評価の仕組みを強化すべきです。</div>
+  </div>
+
+  <div class="highlight">
+    ⚠️ ただし、シンガポールは小さな国だからこそ政府主導がうまくいく面も。規模も事情も違う日本への単純な「コピー」は難しく、日本の強み（技術力・文化・市場規模）を活かした独自の戦略が大切です。
+  </div>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div style="font-size:13px; font-weight:700; color:white; margin-bottom:8px">📚 主な参考・出典</div>
+  <div>シンガポール貿易産業省（MTI）2026年1月発表 | IMD世界競争力年鑑2025<br>シンガポール統計局（SingStat）2025 | Population in Brief 2025<br>OECD PISA 2022 | 世界銀行 | 国際通貨基金（IMF）<br>シンガポール・グリーンプラン公式サイト | Transparency International 2023<br>EF英語能力指数 | 日本厚生労働省（2024年人口動態統計）<br><br>
+  <span style="color:rgba(255,255,255,0.4)">※ 本レポートは2026年3月時点の最新データに基づき作成。一部は公表タイミングの関係で2024〜2025年のデータを使用。</span></div>
+</footer>
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav">
+  <a class="nav-item" href="#basics" onclick="setActive(this)">
+    <span class="nav-icon">🏠</span>基本
+  </a>
+  <a class="nav-item" href="#history" onclick="setActive(this)">
+    <span class="nav-icon">📜</span>歴史
+  </a>
+  <a class="nav-item" href="#present" onclick="setActive(this)">
+    <span class="nav-icon">📊</span>現在
+  </a>
+  <a class="nav-item" href="#compare" onclick="setActive(this)">
+    <span class="nav-icon">🆚</span>比較
+  </a>
+  <a class="nav-item" href="#challenges" onclick="setActive(this)">
+    <span class="nav-icon">⚠️</span>課題
+  </a>
+  <a class="nav-item" href="#lessons" onclick="setActive(this)">
+    <span class="nav-icon">💡</span>教訓
+  </a>
+</nav>
+
+<script>
+  function toggleAccordion(btn) {
+    const card = btn.closest('.accordion');
+    card.classList.toggle('open');
+  }
+
+  function setActive(el) {
+    document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  // Intersection Observer to highlight active nav
+  const sections = document.querySelectorAll('section[id], div[id]');
+  const navItems = document.querySelectorAll('.nav-item');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navItems.forEach(item => {
+          item.classList.toggle('active', item.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { threshold: 0.4 });
+
+  sections.forEach(s => observer.observe(s));
+
+  // Animate stat bars on scroll
+  const bars = document.querySelectorAll('.bar-fill');
+  const barObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.width = entry.target.style.width; // trigger reflow
+      }
+    });
+  }, { threshold: 0.5 });
+  bars.forEach(b => barObserver.observe(b));
+</script>
+
+</body>
+</html>
